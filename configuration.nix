@@ -39,6 +39,7 @@
     pkgs.opensc
     pkgs.pinentry-curses
     pkgs.delta
+    pkgs.nmap
   ];
 
   # This value determines the NixOS release from which the default
